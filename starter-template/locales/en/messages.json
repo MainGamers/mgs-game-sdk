@@ -1,0 +1,10 @@
+{
+  "title": "Starter Ring",
+  "hint": "Tap or press Space inside the gold arc. Land 8 hits in a row.",
+  "start": "Start",
+  "retry": "Retry",
+  "pause": "Pause",
+  "resume": "Resume",
+  "won": "Complete",
+  "missed": "Missed"
+}

@@ -1,0 +1,13 @@
+html,
+body,
+#game {
+  height: 100%;
+  margin: 0;
+  background: #061527;
+  color: #ffffff;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+* {
+  box-sizing: border-box;
+}

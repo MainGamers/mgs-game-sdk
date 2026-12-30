@@ -1,0 +1,21 @@
+{
+  "name": "@mgs/game-sdk",
+  "version": "1.0.0",
+  "description": "MainGamers Game Platform Bridge v1 SDK, packager, and package validator",
+  "type": "module",
+  "license": "MIT",
+  "exports": {
+    ".": "./sdk/index.ts",
+    "./schema": "./sdk/manifest-v1.schema.json"
+  },
+  "bin": {
+    "mgs-game-pack": "./sdk/pack.mjs",
+    "mgs-game-verify": "./sdk/verify.mjs"
+  },
+  "scripts": {
+    "verify": "node sdk/verify.mjs"
+  },
+  "engines": {
+    "node": ">=22.12.0"
+  }
+}
